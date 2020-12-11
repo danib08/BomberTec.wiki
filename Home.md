@@ -1,1 +1,1 @@
-Welcome to the BomberTec wiki!
+# Bienvenido a la Wiki de BomberTec
